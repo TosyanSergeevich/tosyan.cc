@@ -157,6 +157,15 @@ progress::-moz-progress-bar{background:linear-gradient(#f4c278,#aa5d23)}
 .field-grid{display:grid;gap:.45rem}
 .field-grid h3{font-size:1.05rem}
 .field-grid p{margin:.25rem 0 0;font-size:.84rem}
+.plan-note{grid-area:plan-note;overflow-wrap:anywhere}
+.plan-note h2{margin:.15rem 0 .55rem;padding-bottom:.4rem;border-bottom:1px solid #b99163;color:#54271b;font-size:1.37rem}
+.plan-note .section-mark,.plan-grid summary{color:#752720}
+.plan-grid{display:block;columns:2;column-gap:.9rem}
+.plan-grid details{margin:0 0 .45rem;break-inside:avoid}
+.plan-grid summary{font-weight:800}
+.plan-grid li b{display:inline}
+#plan-note{margin:.55rem 0 0;color:#593a2a;font-size:.84rem}
+#plan-note:empty{display:none}
 #craft summary{color:#54271b;font:800 1rem var(--heading)}
 #craft .rule h3{margin:0}
 .rule ul{margin:.3rem 0 0;padding-left:1.05rem;font-size:.84rem;display:grid;gap:.22rem}
@@ -185,7 +194,7 @@ th,td{padding:.48rem .55rem;text-align:left;vertical-align:top;border-bottom:1px
 th{background:#6a2823;color:#ffefcd}
 @media(min-width:64.001rem){
   .journal-left{reading-flow:grid-rows}
-  .stages,.sidebar,.tools,.chapters{grid-area:auto}
+  .plan-note,.stages,.sidebar,.tools,.chapters{grid-area:auto}
 }
 footer{padding:1rem 0 1.5rem;border-top:3px double var(--edge);color:var(--muted);font-size:.85rem}
 .toast{position:fixed;z-index:2;inset:auto auto 1rem 50%;transform:translateX(-50%);border:3px double var(--edge);
@@ -194,7 +203,7 @@ footer{padding:1rem 0 1.5rem;border-top:3px double var(--edge);color:var(--muted
 @media(min-width:64.001rem){.stage-scroll{max-height:29rem;overflow:auto}}
 @media(max-width:64rem){
   .wrap{width:min(100% - 1.25rem,44rem)}
-  .journal{grid-template-columns:minmax(0,1fr);grid-template-areas:"route" "character" "stages" "sidebar" "tools" "chapters";gap:.75rem;reading-flow:grid-rows}
+  .journal{grid-template-columns:minmax(0,1fr);grid-template-areas:"route" "character" "plan-note" "stages" "sidebar" "tools" "chapters";gap:.75rem;reading-flow:grid-rows}
   .journal-left,.journal-center{display:contents}
   .route{padding:.5rem .6rem}
   .route h2{font-size:1.1rem}
@@ -221,6 +230,7 @@ footer{padding:1rem 0 1.5rem;border-top:3px double var(--edge);color:var(--muted
   .paper{padding:.68rem}
   .tabs button{min-height:2.75rem;padding-inline:.48rem;font-size:.83rem}
   .twocol{grid-template-columns:1fr}
+  .plan-grid{columns:1}
   .tools{grid-template-columns:1fr}
 }
 @keyframes sparks{0%{opacity:.2;transform:translateY(10px)}35%{opacity:1}100%{opacity:.25;transform:translateY(-14px)}}
@@ -386,6 +396,61 @@ footer{padding:1rem 0 1.5rem;border-top:3px double var(--edge);color:var(--muted
 
 
 <div class="journal-center">
+<section class="paper plan-note" id="next-steps" aria-labelledby="next-steps-title">
+  <span class="section-mark">Свежий план · собирается при обновлении карточки</span>
+  <h2 id="next-steps-title">Что делать дальше</h2>
+  <div class="field-grid plan-grid">
+    <details class="rule" data-plan="quests" open>
+      <summary>Квесты</summary>
+      <ul>
+<!-- PLAN:quests:START -->
+          <li>Этап 2 (26–30): в <a href="https://www.wowhead.com/forever/zone=11" data-wowhead="zone=11&domain=forever">Болотина</a> иди к <a href="https://www.wowhead.com/forever/npc=13155" data-wowhead="npc=13155&domain=forever">Посланница стражей смерти</a> и собирай задания на <a href="https://www.wowhead.com/forever/quest=95682" data-wowhead="quest=95682&domain=forever">Разжать Пасть</a> — там же ищи группу.</li>
+          <li>Добей в <a href="https://www.wowhead.com/forever/zone=719" data-wowhead="zone=719&domain=forever">Пучине</a> и <a href="https://www.wowhead.com/forever/zone=718" data-wowhead="zone=718&domain=forever">Стенаниях</a> всё, что ещё не посерело: на 27-м последние задания этих подземелий доживают свой срок.</li>
+          <li>Хвост <a href="https://www.wowhead.com/forever/zone=17" data-wowhead="zone=17&domain=forever">Степи</a> (квесты 25–27) уже не стоит времени: если не закрыт — закрывай только по пути.</li>
+          <li>Ключ от Даларана забирай на 30-м у <a href="https://www.wowhead.com/forever/npc=269127" data-wowhead="npc=269127&domain=forever">Проекция Модеры</a>, раньше туда не суйся.</li>
+        <!-- PLAN:quests:END -->
+      </ul>
+    </details>
+    <details class="rule" data-plan="gear">
+      <summary>Снаряжение</summary>
+      <ul>
+<!-- PLAN:gear:START -->
+          <li>Пояс — <a href="https://www.wowhead.com/forever/item=15011" data-wowhead="item=15011&domain=forever">Lupine Cord of Intellect</a> (требует 10-й, даёт только интеллект): самый старый слот, меняй первым.</li>
+          <li>Шея — <a href="https://www.wowhead.com/forever/item=281265" data-wowhead="item=281265&domain=forever">Roadwatcher's Confidence</a> даёт только дух: замену ищи среди ловкости и силы атаки.</li>
+          <li>Плечи — <a href="https://www.wowhead.com/forever/item=270023" data-wowhead="item=270023&domain=forever">Tanned Shoulderpads</a> без ловкости и выносливости: ищи кожу с ловкостью, подойдёт и крафт.</li>
+          <li>Кисти и ноги — <a href="https://www.wowhead.com/forever/item=10413" data-wowhead="item=10413&domain=forever">Gloves of the Fang</a> и <a href="https://www.wowhead.com/forever/item=7282" data-wowhead="item=7282&domain=forever">Light Leather Pants</a> с требованием 14-го: к 27-му это уже прошлый век.</li>
+          <li>Грудь — <a href="https://www.wowhead.com/forever/item=271212" data-wowhead="item=271212&domain=forever">Bloodied Chestwraps</a>: ловкость есть, но с духом вместо выносливости.</li>
+          <li>Ступни — <a href="https://www.wowhead.com/forever/item=10411" data-wowhead="item=10411&domain=forever">Footpads of the Fang</a> с требованием 17-го: из семи слотов это второй по возрасту.</li>
+          <li>Лук — <a href="https://www.wowhead.com/forever/item=273843" data-wowhead="item=273843&domain=forever">Fallenroot Longbow</a> с требованием 23-го: в Болотине и Даларане есть замена, урон дальнего боя — твой главный стат.</li>
+          <li>Основное оружие <a href="https://www.wowhead.com/forever/item=6504" data-wowhead="item=6504&domain=forever">Wingblade</a> слабее оффхенда <a href="https://www.wowhead.com/forever/item=16886" data-wowhead="item=16886&domain=forever">Outlaw Sabre</a> — для стрелка это терпимо.</li>
+        <!-- PLAN:gear:END -->
+      </ul>
+    </details>
+    <details class="rule" data-plan="craft">
+      <summary>Ремесло · <span id="plan-craft-title">Кожевничество 89 / 150</span></summary>
+      <ul>
+<!-- PLAN:craft:START -->
+          <li>Сейчас шаг 80–95: сшей 20 <a href="https://www.wowhead.com/forever/item=4233" data-wowhead="item=4233&domain=forever">Cured Medium Hide</a> (из <a href="https://www.wowhead.com/forever/item=4232" data-wowhead="item=4232&domain=forever">Medium Hide</a> и соли). <b>Не продавай их</b> — все 20 нужны на <a href="https://www.wowhead.com/forever/item=4249" data-wowhead="item=4249&domain=forever">Dark Leather Belt</a> со 105-го.</li>
+          <li>95–105: 22 <a href="https://www.wowhead.com/forever/item=4246" data-wowhead="item=4246&domain=forever">Fine Leather Belt</a> (из <a href="https://www.wowhead.com/forever/item=2318" data-wowhead="item=2318&domain=forever">Light Leather</a> и <a href="https://www.wowhead.com/forever/item=2320" data-wowhead="item=2320&domain=forever">Coarse Thread</a>); 20 поясов придержать для следующего шага.</li>
+          <li>105–125: 20 <a href="https://www.wowhead.com/forever/item=4249" data-wowhead="item=4249&domain=forever">Dark Leather Belt</a> (<a href="https://www.wowhead.com/forever/item=4233" data-wowhead="item=4233&domain=forever">Cured Medium Hide</a>, <a href="https://www.wowhead.com/forever/item=2321" data-wowhead="item=2321&domain=forever">Fine Thread</a>, <a href="https://www.wowhead.com/forever/item=4340" data-wowhead="item=4340&domain=forever">Gray Dye</a>).</li>
+          <li>125–130: 8 <a href="https://www.wowhead.com/forever/item=4234" data-wowhead="item=4234&domain=forever">Heavy Leather</a> — тоже придержать, они понадобятся позже.</li>
+          <li>На 145 по пути возьми рецепт <a href="https://www.wowhead.com/forever/item=5973" data-wowhead="item=5973&domain=forever">Pattern: Barbaric Leggings</a> — с ним следующий отрезок дешевле.</li>
+        <!-- PLAN:craft:END -->
+      </ul>
+    </details>
+    <details class="rule" data-plan="avoid">
+      <summary>Чего не делать</summary>
+      <ul>
+<!-- PLAN:avoid:START -->
+          <li>Не скупай <a href="https://www.wowhead.com/forever/item=2319" data-wowhead="item=2319&domain=forever">Medium Leather</a> на шаге 80–95: через шкуры выходит дешевле, а 20 cured hide всё равно обязательны.</li>
+          <li>Снятие шкур 166 / 225 специально не качай — растёт на квестовых зверях; порог 225 выше всё равно не пустит без тренера.</li>
+          <li>Не шей «на всякий случай»: только в самый слабый слот и только если вещь лучше текущей.</li>
+        <!-- PLAN:avoid:END -->
+      </ul>
+    </details>
+  </div>
+  <p class="muted" id="plan-note">Рецепты и шаги — по гайду wow-professions по Forever (путь 70–150); цифры там оценки, на жёлтых рецептах очко идёт не с каждого крафта.</p>
+</section>
 <div class="stages paper" id="plans">
 <noscript>Интерактивность требует JavaScript. Подземелья и квесты доступны ниже.</noscript>
 <a class="jump-search" href="#q" hidden>Поиск по всем квестам и прогресс маршрута ↓</a>
@@ -2877,56 +2942,6 @@ footer{padding:1rem 0 1.5rem;border-top:3px double var(--edge);color:var(--muted
         </details>
       </div>
     </div>
-  </section>
-  <section class="paper" id="next-steps" aria-labelledby="next-steps-title">
-    <span class="section-mark">Свежий план · собирается при обновлении карточки</span>
-    <h2 id="next-steps-title">Что делать дальше</h2>
-    <div class="field-grid">
-<!-- PLAN:START -->
-      <details class="rule" open>
-        <summary>Квесты</summary>
-        <ul>
-          <li>Этап 2 (26–30): в <a href="https://www.wowhead.com/forever/zone=11" data-wowhead="zone=11&domain=forever">Болотина</a> иди к <a href="https://www.wowhead.com/forever/npc=13155" data-wowhead="npc=13155&domain=forever">Посланница стражей смерти</a> и собирай задания на <a href="https://www.wowhead.com/forever/quest=95682" data-wowhead="quest=95682&domain=forever">Разжать Пасть</a> — там же ищи группу.</li>
-          <li>Добей в <a href="https://www.wowhead.com/forever/zone=719" data-wowhead="zone=719&domain=forever">Пучине</a> и <a href="https://www.wowhead.com/forever/zone=718" data-wowhead="zone=718&domain=forever">Стенаниях</a> всё, что ещё не посерело: на 27-м последние задания этих подземелий доживают свой срок.</li>
-          <li>Хвост <a href="https://www.wowhead.com/forever/zone=17" data-wowhead="zone=17&domain=forever">Степи</a> (квесты 25–27) уже не стоит времени: если не закрыт — закрывай только по пути.</li>
-          <li>Ключ от Даларана забирай на 30-м у <a href="https://www.wowhead.com/forever/npc=269127" data-wowhead="npc=269127&domain=forever">Проекция Модеры</a>, раньше туда не суйся.</li>
-        </ul>
-      </details>
-      <details class="rule" open>
-        <summary>Снаряжение</summary>
-        <ul>
-          <li>Пояс — <a href="https://www.wowhead.com/forever/item=15011" data-wowhead="item=15011&domain=forever">Lupine Cord of Intellect</a> (требует 10-й, даёт только интеллект): самый старый слот, меняй первым.</li>
-          <li>Шея — <a href="https://www.wowhead.com/forever/item=281265" data-wowhead="item=281265&domain=forever">Roadwatcher's Confidence</a> даёт только дух: замену ищи среди ловкости и силы атаки.</li>
-          <li>Плечи — <a href="https://www.wowhead.com/forever/item=270023" data-wowhead="item=270023&domain=forever">Tanned Shoulderpads</a> без ловкости и выносливости: ищи кожу с ловкостью, подойдёт и крафт.</li>
-          <li>Кисти и ноги — <a href="https://www.wowhead.com/forever/item=10413" data-wowhead="item=10413&domain=forever">Gloves of the Fang</a> и <a href="https://www.wowhead.com/forever/item=7282" data-wowhead="item=7282&domain=forever">Light Leather Pants</a> с требованием 14-го: к 27-му это уже прошлый век.</li>
-          <li>Грудь — <a href="https://www.wowhead.com/forever/item=271212" data-wowhead="item=271212&domain=forever">Bloodied Chestwraps</a>: ловкость есть, но с духом вместо выносливости.</li>
-          <li>Ступни — <a href="https://www.wowhead.com/forever/item=10411" data-wowhead="item=10411&domain=forever">Footpads of the Fang</a> с требованием 17-го: из семи слотов это второй по возрасту.</li>
-          <li>Лук — <a href="https://www.wowhead.com/forever/item=273843" data-wowhead="item=273843&domain=forever">Fallenroot Longbow</a> с требованием 23-го: в Болотине и Даларане есть замена, урон дальнего боя — твой главный стат.</li>
-          <li>Основное оружие <a href="https://www.wowhead.com/forever/item=6504" data-wowhead="item=6504&domain=forever">Wingblade</a> слабее оффхенда <a href="https://www.wowhead.com/forever/item=16886" data-wowhead="item=16886&domain=forever">Outlaw Sabre</a> — для стрелка это терпимо.</li>
-        </ul>
-      </details>
-      <details class="rule" open>
-        <summary>Кожевничество 89 / 150</summary>
-        <ul>
-          <li>Сейчас шаг 80–95: сшей 20 <a href="https://www.wowhead.com/forever/item=4233" data-wowhead="item=4233&domain=forever">Cured Medium Hide</a> (из <a href="https://www.wowhead.com/forever/item=4232" data-wowhead="item=4232&domain=forever">Medium Hide</a> и соли). <b>Не продавай их</b> — все 20 нужны на <a href="https://www.wowhead.com/forever/item=4249" data-wowhead="item=4249&domain=forever">Dark Leather Belt</a> со 105-го.</li>
-          <li>95–105: 22 <a href="https://www.wowhead.com/forever/item=4246" data-wowhead="item=4246&domain=forever">Fine Leather Belt</a> (из <a href="https://www.wowhead.com/forever/item=2318" data-wowhead="item=2318&domain=forever">Light Leather</a> и <a href="https://www.wowhead.com/forever/item=2320" data-wowhead="item=2320&domain=forever">Coarse Thread</a>); 20 поясов придержать для следующего шага.</li>
-          <li>105–125: 20 <a href="https://www.wowhead.com/forever/item=4249" data-wowhead="item=4249&domain=forever">Dark Leather Belt</a> (<a href="https://www.wowhead.com/forever/item=4233" data-wowhead="item=4233&domain=forever">Cured Medium Hide</a>, <a href="https://www.wowhead.com/forever/item=2321" data-wowhead="item=2321&domain=forever">Fine Thread</a>, <a href="https://www.wowhead.com/forever/item=4340" data-wowhead="item=4340&domain=forever">Gray Dye</a>).</li>
-          <li>125–130: 8 <a href="https://www.wowhead.com/forever/item=4234" data-wowhead="item=4234&domain=forever">Heavy Leather</a> — тоже придержать, они понадобятся позже.</li>
-          <li>На 145 по пути возьми рецепт <a href="https://www.wowhead.com/forever/item=5973" data-wowhead="item=5973&domain=forever">Pattern: Barbaric Leggings</a> — с ним следующий отрезок дешевле.</li>
-        </ul>
-      </details>
-      <details class="rule">
-        <summary>Чего не делать</summary>
-        <ul>
-          <li>Не скупай <a href="https://www.wowhead.com/forever/item=2319" data-wowhead="item=2319&domain=forever">Medium Leather</a> на шаге 80–95: через шкуры выходит дешевле, а 20 cured hide всё равно обязательны.</li>
-          <li>Снятие шкур 166 / 225 специально не качай — растёт на квестовых зверях; порог 225 выше всё равно не пустит без тренера.</li>
-          <li>Не шей «на всякий случай»: только в самый слабый слот и только если вещь лучше текущей.</li>
-        </ul>
-      </details>
-      <p class="muted">Рецепты и шаги — по гайду wow-professions по Forever (путь 70–150); цифры там оценки, на жёлтых рецептах очко идёт не с каждого крафта.</p>
-<!-- PLAN:END -->
-    </div>
-    <p class="muted">Рецепты и шаги — по гайду wow-professions по Forever (путь 70–150); цифры там оценки, на жёлтых рецептах очко идёт не с каждого крафта.</p>
   </section>
   <section class="paper" id="craft" aria-labelledby="craft-title">
     <span class="section-mark">Привал и припасы</span>
