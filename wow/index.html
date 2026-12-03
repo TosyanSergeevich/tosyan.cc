@@ -125,6 +125,8 @@ progress::-moz-progress-bar{background:linear-gradient(#f4c278,#aa5d23)}
 .badge,.cnt{padding:.06rem .35rem;border:1px solid #997348;color:#ffe0a1;background:#2b2017;font-size:.78rem;white-space:nowrap}
 .cnt{margin-left:auto}
 .dungeon.done .cnt{background:#414c2c}
+.dungeon.closed{border-color:#4a5a33}
+.closed-tag{padding:.06rem .35rem;background:#414c2c;color:#e6f0d0;font-size:.75rem;white-space:nowrap;margin-left:.35rem}
 .entrance{margin:.55rem 0;font-style:italic}
 .note,.prep,.next-jump{margin:.6rem 0 0;padding:.55rem .68rem;border-left:3px solid var(--red);background:#6f341419}
 .prep{margin:0 0 .65rem}
@@ -405,7 +407,7 @@ footer{padding:1rem 0 1.5rem;border-top:3px double var(--edge);color:var(--muted
       <ul>
 <!-- PLAN:quests:START -->
           <li>Этап 2 (26–30): в <a href="https://www.wowhead.com/forever/zone=11" data-wowhead="zone=11&domain=forever">Болотина</a> иди к <a href="https://www.wowhead.com/forever/npc=13155" data-wowhead="npc=13155&domain=forever">Посланница стражей смерти</a> и собирай задания на <a href="https://www.wowhead.com/forever/quest=95682" data-wowhead="quest=95682&domain=forever">Разжать Пасть</a> — там же ищи группу.</li>
-          <li>Добей в <a href="https://www.wowhead.com/forever/zone=719" data-wowhead="zone=719&domain=forever">Пучине</a> и <a href="https://www.wowhead.com/forever/zone=718" data-wowhead="zone=718&domain=forever">Стенаниях</a> всё, что ещё не посерело: на 27-м последние задания этих подземелий доживают свой срок.</li>
+          <li>Пещеры Стенаний и Крепость Тёмного Клыка закрыты — в них не возвращайся. Следующий заход — Раскопки над Вельгаром (26–33): ласт там 31-го, так что группу ищи уже сейчас.</li>
           <li>Хвост <a href="https://www.wowhead.com/forever/zone=17" data-wowhead="zone=17&domain=forever">Степи</a> (квесты 25–27) уже не стоит времени: если не закрыт — закрывай только по пути.</li>
           <li>Ключ от Даларана забирай на 30-м у <a href="https://www.wowhead.com/forever/npc=269127" data-wowhead="npc=269127&domain=forever">Проекция Модеры</a>, раньше туда не суйся.</li>
         <!-- PLAN:quests:END -->
@@ -471,11 +473,12 @@ footer{padding:1rem 0 1.5rem;border-top:3px double var(--edge);color:var(--muted
     <div class="why"><span class="lb">Почему такой порядок</span>Низкие инсты закрываются первыми, потому что к 27–28 их квесты посереют и опыт за них упадёт до нуля. Пучину и Стенания нельзя тянуть: их цепочки начинаются на 17–21-м, а сам инст — 24–32.</div>
   </div>
   
-  <article class="dungeon" data-id="0" data-min="20" data-max="30">
+  <article class="dungeon closed" data-id="0" data-min="20" data-max="30" data-closed="true">
     <header class="dhead">
       <h4>Крепость Тёмного Клыка</h4>
       <span class="badge">20–30</span>
       <span class="cnt" data-cnt="0">0/4</span>
+      <span class="closed-tag">закрыто</span>
     </header>
     <p class="entrance">Крепость в Серебряном бору, к югу от Гробницы. Вход рядом с дорогой к Подгороду.</p>
     <div class="quests">
@@ -514,11 +517,12 @@ footer{padding:1rem 0 1.5rem;border-top:3px double var(--edge);color:var(--muted
     </div>
     <p class="note">Квесты Орды дают с 16–18-го, то есть часть уже зелёная — но заход быстрый и по дороге. Шар Соран'рука — чернокнижникам, тебе не нужен.</p>
   </article>
-  <article class="dungeon" data-id="1" data-min="24" data-max="32">
+  <article class="dungeon closed" data-id="1" data-min="24" data-max="32" data-closed="true">
     <header class="dhead">
       <h4>Непроглядная Пучина</h4>
       <span class="badge">24–32</span>
       <span class="cnt" data-cnt="1">0/7</span>
+      <span class="closed-tag">закрыто</span>
     </header>
     <p class="entrance">Вход на Зорамском взморье в Ясеневом лесу.</p>
     <div class="quests">
@@ -581,11 +585,12 @@ footer{padding:1rem 0 1.5rem;border-top:3px double var(--edge);color:var(--muted
     </div>
     <p class="note">Главное — цепочка с 17-го: «Угроза из Глубин» у Цунамана в Когтистых горах (47,3 64,2), сдаёшь Дже'неу в Зорам'гаре. Без неё половина квестов не откроется. Внутри ещё Страж Талрид и «Барон Акванис» с водяной сферы.</p>
   </article>
-  <article class="dungeon" data-id="2" data-min="15" data-max="24">
+  <article class="dungeon closed" data-id="2" data-min="15" data-max="24" data-closed="true">
     <header class="dhead">
       <h4>Пещеры Стенаний</h4>
       <span class="badge">15–24</span>
       <span class="cnt" data-cnt="2">0/9</span>
+      <span class="closed-tag">закрыто</span>
     </header>
     <p class="entrance">Пещера в Степях, к юго-западу от Перекрёстка; Налпак и Эбру над входом.</p>
     <div class="quests">
@@ -2990,7 +2995,7 @@ const CHARACTER_DATA = {
   professions: [{"name_ru": "Кожевничество", "value": 89, "max": 150}, {"name_ru": "Снятие шкур", "value": 167, "max": 225}, {"name_ru": "Кулинария", "value": 150, "max": 150}, {"name_ru": "Рыбалка", "value": 125, "max": 150}, {"name_ru": "Первая помощь", "value": 93, "max": 150}],
   pet: {"name": "Беляш"},
   pvp: {"honorable_kills": 58},
-  next_jump: "Проверь цвет незакрытых квестов Пучины и Стенаний и добей те, что вот-вот посереют. Затем из Арати (Зарук) — к Посланнице стражей смерти в Болотину: собери задания на Раскопки Вельгара и ищи группу. За ключом от Даларана — к Проекции Модеры на 30-м."
+  next_jump: "Стенания и Тёмный Клык закрыты, Пучину тоже закрыл. Из Арати (Зарук) — к Посланнице стражей смерти в Болотину: бери «Разжать Пасть» и остальные задания зоны, параллельно ищи группу на Раскопки. За ключом от Даларана — к Проекции Модеры на 30-м."
 };
 
 (function () {
