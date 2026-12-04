@@ -591,7 +591,7 @@ img{max-width:100%;height:auto}
 .qbody > details[open] > .qtop::after{transform:rotate(-135deg)}
 .qhow{color:var(--ink-soft);font-size:.92rem;line-height:1.5;margin:.3rem 0 0;max-width:72ch}
 .way{
-  display:inline-block;max-width:100%;margin:.35rem 0 .2rem;padding:.45rem .6rem;min-height:34px;
+  display:inline-block;max-width:100%;margin:.35rem 0 .2rem;padding:.5rem .65rem;min-height:40px;
   border:1px dashed #b78f52;border-radius:.25rem;background:#ffffff66;
   font:.82rem/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:#6d4a24;
   overflow-wrap:anywhere;text-align:left;cursor:pointer;
@@ -905,7 +905,7 @@ img{max-width:100%;height:auto}
 .foot-in .ornament{width:min(100%,22rem);margin:0}
 .foot-note{max-width:76ch;margin:0;color:#bb9b77;font-size:.86rem;line-height:1.6}
 .foot-top{
-  margin-top:.4rem;padding:.45rem .9rem;border:1px solid #5a4130;border-radius:999px;
+  margin-top:.4rem;padding:.55rem .95rem;min-height:40px;display:inline-flex;align-items:center;border:1px solid #5a4130;border-radius:999px;
   font:700 .84rem/1 var(--font-ui);color:var(--gold-dim);text-decoration:none;
   transition:border-color var(--dur-1),color var(--dur-1),background var(--dur-1);
 }
@@ -921,6 +921,17 @@ img{max-width:100%;height:auto}
   .tabs button{padding:.5rem .65rem;font-size:.9rem}
   .tabs button[aria-selected="true"]{background:#b78f5214}
 }
+
+/* ярлык-наклейка у заголовка секции */
+.sec-mark{
+  display:inline-block;padding:.24rem .65rem .22rem;margin-bottom:.55rem;
+  background:linear-gradient(#f6e7c6,#e6d2ab);color:#6d4a24;
+  border:1px solid #b78f52;border-radius:1px;
+  box-shadow:0 2px 6px #00000055,inset 0 1px 0 #fff8e9;
+  transform:rotate(-.7deg);
+  font:800 11px/1.2 var(--font-ui);letter-spacing:.14em;text-transform:uppercase;
+}
+.sec-head{position:relative}
 
 
 /* деревья талантов: перенесено из прежней вёрстки без изменений */
@@ -3702,7 +3713,7 @@ img{max-width:100%;height:auto}
     parts = Array.from({ length: n }, () => ({
       x: Math.random() * w,
       y: Math.random() * h,
-      r: .7 + Math.random() * 1.6,
+      r: .9 + Math.random() * 1.9,
       vy: 5 + Math.random() * 11,
       amp: 5 + Math.random() * 16,
       ph: Math.random() * Math.PI * 2,
@@ -3739,7 +3750,7 @@ img{max-width:100%;height:auto}
   function stop() { running = false; cancelAnimationFrame(raf); }
   function boot() {
     size();
-    spawn(innerWidth < 640 ? 18 : 42);
+    spawn(innerWidth < 640 ? 24 : 60);
     draw(.016);
     start();
   }
@@ -3747,7 +3758,7 @@ img{max-width:100%;height:auto}
   let rz = 0;
   addEventListener('resize', () => {
     clearTimeout(rz);
-    rz = setTimeout(() => { stop(); size(); spawn(innerWidth < 640 ? 18 : 42); draw(.016); start(); }, 160);
+    rz = setTimeout(() => { stop(); size(); spawn(innerWidth < 640 ? 24 : 60); draw(.016); start(); }, 160);
   });
   document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); else start(); });
   if ('IntersectionObserver' in window) {
